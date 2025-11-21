@@ -24,7 +24,7 @@ Please refer to Respect/Validation [docs](https://respect-validation.readthedocs
 
 ### PHP
 
-If using PHP, the filter property can be set to a validation instance, for example always valid:
+If using PHP, the filter property can be set to a Validation instance, for example always valid:
 
 ```php
 v::alwaysValid()
