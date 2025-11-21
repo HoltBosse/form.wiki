@@ -30,4 +30,4 @@ If using PHP, the filter property can be set to a validation instance, for examp
 v::alwaysValid()
 ```
 
-Please Refer to respect/validation [docs](https://respect-validation.readthedocs.io/en/2.4/) for more details.
+Please Refer to Respect/Validation [docs](https://respect-validation.readthedocs.io/en/2.4/) for more details.
