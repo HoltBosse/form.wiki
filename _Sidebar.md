@@ -12,7 +12,7 @@
 
 - [Base Field](https://github.com/holtbosse/form/wiki/Base-Field)
 - [Validation](https://github.com/holtbosse/form/wiki/Validation)
-- [Logic]()
+- [Logic](https://github.com/holtbosse/form/wiki/Logic)
 - [Custom Fields]()
 - [Loading Fields]()
  

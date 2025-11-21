@@ -14,6 +14,6 @@ An overview of https://github.com/HoltBosse/form/blob/master/src/Field.php
 * `maxlength`: Used for html client side validation of how long the field is as well as once submitted. Defaults to 99999.
 * `minlength`: Used for html client side validation of how long the field is as well as once submitted. Defaults to 0.
 * `placeholder`: placeholder text show on the client till a value is inputted/selected.
-* `logic`: Rules for conditionally showing a field or now, see TODO for more information.
+* `logic`: Rules for conditionally showing a field or now, see https://github.com/holtbosse/form/wiki/Logic for more information.
 * `nowrap`: Boolean for if the field should be wrapped in a form with the default html elements. Defaults to false.
 * `form`: Allows setting the html form attribute.
