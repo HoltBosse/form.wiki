@@ -1,4 +1,4 @@
-This Package uses [Composer](https://getcomposer.org/) for package management, to see more details: https://getcomposer.org/doc/00-intro.md
+This package uses [Composer](https://getcomposer.org/) for package management. To see more details: https://getcomposer.org/doc/00-intro.md
 
 ## Install
 
