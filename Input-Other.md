@@ -1,0 +1,1 @@
+See https://github.com/HoltBosse/form/blob/master/src/Input.php for more details.

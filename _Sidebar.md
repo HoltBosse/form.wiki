@@ -31,4 +31,4 @@
 
 - [Safe Html](https://github.com/holtbosse/form/wiki/Safe-Html)
 - [Validation](https://github.com/holtbosse/form/wiki/Input-Validation)
-- [Other]()
+- [Other](https://github.com/holtbosse/form/wiki/Input-Other)
