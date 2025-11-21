@@ -13,7 +13,7 @@
 - [Base Field](https://github.com/holtbosse/form/wiki/Base-Field)
 - [Validation](https://github.com/holtbosse/form/wiki/Validation)
 - [Logic](https://github.com/holtbosse/form/wiki/Logic)
-- [Custom Fields]()
+- [Custom Fields](https://github.com/holtbosse/form/wiki/Custom-Fields)
 - [Loading Fields]()
  
 ## Rendering Form
