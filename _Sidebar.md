@@ -29,6 +29,6 @@
 
 # Input
 
-- [Safe Html]()
+- [Safe Html](https://github.com/holtbosse/form/wiki/Safe-Html)
 - [Validation]()
 - [Other]()
