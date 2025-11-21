@@ -1,6 +1,6 @@
 Welcome to the form wiki!
 
-This library enables the ability to define forms via json files or php objects
+This library enables the ability to define forms via JSON files or PHP objects
 
 Features:
 * Base custom fields
