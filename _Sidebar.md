@@ -2,4 +2,5 @@
 
 ## Installation & Configuration
 
-[🔧 How to Install](https://github.com/holtbosse/form/wiki/How-to-Install)
+[🔧 How to Install](https://github.com/holtbosse/form/wiki/Install)
+[Getting Started](https://github.com/holtbosse/form/wiki/Getting-Started)
