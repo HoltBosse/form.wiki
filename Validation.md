@@ -18,7 +18,7 @@ An example:
 ```
 This example checks that the field is set to a string and length is between 0 and 255.
 
-See TODO for more details on how this json object rule is parsed to a validator instance.
+See https://github.com/holtbosse/form/wiki/Input-Validation for more details on how this json object rule is parsed to a validator instance.
 
 Please Refer to respect/validation [docs](https://respect-validation.readthedocs.io/en/2.4/) for more details.
 
