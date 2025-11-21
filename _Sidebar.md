@@ -23,9 +23,9 @@
 
 ## Misc Utilities
 
-- [Email]()
-- [Json]()
-- [Other]()
+- [Email](https://github.com/holtbosse/form/wiki/Email)
+- [Json](https://github.com/holtbosse/form/wiki/Json)
+- [Other](https://github.com/holtbosse/form/wiki/Forms-Other)
 
 # Input
 
