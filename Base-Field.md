@@ -9,7 +9,7 @@ An overview of https://github.com/HoltBosse/form/blob/master/src/Field.php
 * `label`: Label shown above the field displayed to the user.
 * `required`: Boolean, used in validation checks and also the html client side validation. Defaults to false.
 * `description`: String, shown under the field to give the user help text.
-* `filter`: Validation rules, see TODO for more information.
+* `filter`: Validation rules, see https://github.com/holtbosse/form/wiki/Validation for more information.
 * `default`: Default value for the field, if you want it to be set to something on load.
 * `maxlength`: Used for html client side validation of how long the field is as well as once submitted. Defaults to 99999.
 * `minlength`: Used for html client side validation of how long the field is as well as once submitted. Defaults to 0.
