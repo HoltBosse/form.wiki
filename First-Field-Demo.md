@@ -36,3 +36,7 @@ $myFirstForm = new Form("/path/to/json/file/form.json");
 //show the world our form
 $myFirstForm->display();
 ```
+
+## Run
+
+Now if you visit the php page in your web browser, you should an input field with a name and id of first field. Congrats!
