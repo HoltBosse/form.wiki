@@ -1,4 +1,4 @@
-Server Side validation is handled by [Respect/Validation](https://github.com/Respect/Validation) for which the docs can be found at: https://respect-validation.readthedocs.io/en/2.4/.
+Server-side validation is handled by [Respect/Validation](https://github.com/Respect/Validation) for which the docs can be found at: https://respect-validation.readthedocs.io/en/2.4/.
 
 ## Form Fields Validation
 
