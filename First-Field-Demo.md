@@ -30,7 +30,7 @@ use HoltBosse/Form/Form;
 //see https://github.com/holtbosse/form/wiki/Getting-Started
 Form::registerField("Text", "HoltBosse\\Form\\Fields\\Input\\Input");
 
-//see TODO
+//see https://github.com/holtbosse/form/wiki/Instantiating-Form
 $myFirstForm = new Form("/path/to/json/file/form.json");
 
 //show the world our form

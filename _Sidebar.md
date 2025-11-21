@@ -14,11 +14,11 @@
 - [Validation](https://github.com/holtbosse/form/wiki/Validation)
 - [Logic](https://github.com/holtbosse/form/wiki/Logic)
 - [Custom Fields](https://github.com/holtbosse/form/wiki/Custom-Fields)
-- [Loading Fields]()
+- [Loading Fields](https://github.com/holtbosse/form/wiki/Loading-Fields)
  
 ## Rendering Form
 
-- [Instantiating Form]()
+- [Instantiating Form](https://github.com/holtbosse/form/wiki/Instantiating-Form)
 - [Displaying Form]()
 - [Full Form Flow]()
 
