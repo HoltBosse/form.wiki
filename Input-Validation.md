@@ -1,0 +1,1 @@
+See methods `isValidatorRule` and `buildValidatorFromArray` in https://github.com/HoltBosse/form/blob/master/src/Input.php.
